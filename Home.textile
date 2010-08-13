@@ -1,3 +1,3 @@
-## Status
+h2. Status
 
 Scaffold is being rebuilt from the ground up. The core has been finished, and the extensions are well on the way. Without extensions, it will parse a CSS file or string, cache it and send it to the browser gzipped and with all the proper cache headers.
