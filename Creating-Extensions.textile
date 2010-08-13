@@ -4,6 +4,38 @@ Extensions are simple classes which hook into different parts of the system. The
    MyExtension/
       MyExtension.php</code></pre>
 
+h2. Working with the CSS
+
+$source is an instance of Scaffold_Source that is passed through to the hooks from the main system. A source can be a file, a string, a URL etc. It contains the contents of the CSS string currently being parsed, as well as information about the original file, such as when it was last modified.
+
+No matter which type of source it is, it will always be an extension of Scaffold_Source and contain the following methods for working with the contents:
+
+* get() - Returns the CSS string (the contents of the source)
+* set() - Sets the contents
+* id() - A unique identifier for this source. ie. It's used by the cache to create cache files.
+* last_modified() - Returns when the source was last modified. In the case of a string, the modified time will be when the source object was created
+* find() - Finds files relative to the source. This is useful when trying to resolve paths within url() or @imports. 
+
+Refer to the class, located in lib/Scaffold/Source.php for more things you can do with this object.
+
+h2. Creating configuration options
+
+Extensions can have their own options which are set in the config with the rest of Scaffold's options:
+
+<pre><code>$config['AbsoluteUrls']['require_files'] = false;</code></pre>
+
+To access these within the extension:
+
+<pre><code>$this->config['require_files']</code></pre>
+
+Every extension inherits the <code>$_defaults</code> variable. This is where you need to set the default settings for your extension if no settings given:
+
+<pre><code>public $_defaults = array(
+	'require_files' => false
+);</code></pre>
+
+*Extensions should be able to function without any user configuration*. If the require configuration, the extensions shouldn't throw any errors or warnings and just let Scaffold continue on as normal. 
+
 h2. Hooks
 
 h3. Custom Hooks
