@@ -14,3 +14,17 @@ Now, any requests to CSS files in this directory will be put through Scaffold.
 Will automagically be changed to this on the fly:
 
 <pre><code><link rel='stylesheet' href='/stylesheets/scaffold/parse.php?file=/stylesheets/master.css'/></code></pre>
+
+h2. Conditionally parse files
+
+You might not want every request to CSS files passed to Scaffold, in that case, you could require a query string at the end of the path:
+
+<pre><code><link rel='stylesheet' href='/stylesheets/master.css?parse'/></code></pre>
+
+<pre><code><IfModule mod_rewrite.c> 
+    RewriteEngine on
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteCond %{REQUEST_URI} \.css$
+    RewriteCond %{QUERY_STRING} parse
+    RewriteRule ^(.+)$ /scaffold/parse.php?file=%{REQUEST_URI}&%{QUERY_STRING}
+</IfModule></code></pre>
