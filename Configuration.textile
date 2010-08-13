@@ -1,4 +1,4 @@
-Scaffold's configuration is stored within parse.php. Without any configuration options, Scaffold will use it's default configuration values (which are used as examples below). This means that you don't actually need to set any configuration options at all. 
+Scaffold's configuration is stored within parse.php. Without any configuration options, Scaffold will use its default configuration values (which are used as examples below). This means that you don't actually need to set any configuration options at all. 
 
 h2. System
 
