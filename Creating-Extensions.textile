@@ -1,0 +1,23 @@
+Extensions are simple classes which hook into different parts of the system. They’re located in <code>/scaffold/extensions/</code>. If an extension was called ‘MyExtension’, it would look like this:
+
+<pre><code>extensions/
+   MyExtension/
+      MyExtension.php</code></pre>
+
+h2. Hooks
+
+h3. Custom Hooks
+
+h2. Template
+
+<pre><code>class Scaffold_Extension_Template extends Scaffold_Extension
+{
+	public $_defaults = array();
+
+	public function initialize($source) {}
+	public function pre_format($source) {}
+	public function pre_process($source) {}
+	public function process($source) {}
+	public function post_process($source){}
+	public function post_format($source){}
+}</code></pre>
