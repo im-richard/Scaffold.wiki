@@ -1,0 +1,16 @@
+You can use a .htaccess file to automatically pass requests to CSS files through Scaffold. Assuming the Scaffold directory is in the same folder as the CSS file, you could use a .htaccess like this:
+
+<pre><code><IfModule mod_rewrite.c> 
+    RewriteEngine on
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteCond %{REQUEST_URI} \.css$
+    RewriteRule ^(.+)$ /scaffold/parse.php?file=%{REQUEST_URI}&%{QUERY_STRING}
+</IfModule></code></pre>
+
+Now, any requests to CSS files in this directory will be put through Scaffold.
+
+<pre><code><link rel='stylesheet' href='/stylesheets/master.css'/></code></pre>
+
+Will automagically be changed to this on the fly:
+
+<pre><code><link rel='stylesheet' href='/stylesheets/scaffold/parse.php?file=/stylesheets/master.css'/></code></pre>
