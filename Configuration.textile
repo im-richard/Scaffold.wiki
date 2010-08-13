@@ -1,3 +1,5 @@
+Scaffold's configuration is stored within parse.php. Without any configuration options, Scaffold will use it's default configuration values (which are used as examples below). This means that you don't actually need to set any configuration options at all. 
+
 h2. Production (boolean)
 
 bc. $config['production'] = false;
@@ -8,4 +10,4 @@ h2. Cache Lifetime
 
 bc. $config['max_age'] = 3600;
 
-This sets how long a cached file stays valid for. This doesn't affect the headers returned to the browser. After this amount of time, Scaffold will delete the cache file and re-parse it. Setting this to false means Scaffold will only recache the file when the original file changes, which is usually what you want. 
+This sets how long a cached file stays valid for (in seconds). This doesn't affect the headers returned to the browser. After this amount of time, Scaffold will delete the cache file and re-parse it. Setting this to false means Scaffold will only recache the file when the original file changes, which is usually what you want. 
