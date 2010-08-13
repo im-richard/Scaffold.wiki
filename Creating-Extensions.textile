@@ -1,8 +1,25 @@
 Extensions are simple classes which hook into different parts of the system. They’re located in <code>/scaffold/extensions/</code>. If an extension was called ‘MyExtension’, it would look like this:
 
 <pre><code>extensions/
-   MyExtension/
-      MyExtension.php</code></pre>
+   MyExtension/
+      MyExtension.php</code></pre>
+
+h2. Working with the $scaffold object
+
+All extensions have access to their observable object $scaffold. This is accessed like so:
+
+<pre><code>$this->scaffold</code></pre>
+
+From here you have access to Scaffolds public methods, such as notify for creating custom hooks, and the cache, loader and response objects which are stored as variables. With access to the Scaffold object, you can access just about any part of the system and it's objects. You could:
+
+* create your own cache files (along with expiration and time checking)
+* load in files from the filesystem
+* create your own hooks
+* parse chunks of CSS through the parser itself in a loop
+* change the output of scaffold
+* change the way the original file is stored
+
+It's really limitless what you could do with it. 
 
 h2. Working with the CSS
 
@@ -14,9 +31,19 @@ No matter which type of source it is, it will always be an extension of Scaffold
 * set() - Sets the contents
 * id() - A unique identifier for this source. ie. It's used by the cache to create cache files.
 * last_modified() - Returns when the source was last modified. In the case of a string, the modified time will be when the source object was created
-* find() - Finds files relative to the source. This is useful when trying to resolve paths within url() or @imports. 
+* find() - Finds files relative to the source. This is useful when trying to resolve paths within url() or @imports. 
 
 Refer to the class, located in lib/Scaffold/Source.php for more things you can do with this object.
+
+h2. Helper classes
+
+There are two classes that make working with CSS string and files much easier. They are the Scaffold_Helper_CSS class and the Scaffold_Helper_String class. They are essentially classes full of helper functions which can be accessed statically. They include:
+
+* finding properties and values within the CSS
+* locating and replacing at-rules
+* finding CSS style functions
+
+See the classes in lib/Scaffold/Helper for more detailed documentation. 
 
 h2. Creating configuration options
 
@@ -34,11 +61,51 @@ Every extension inherits the <code>$_defaults</code> variable. This is where you
 	'require_files' => false
 );</code></pre>
 
-*Extensions should be able to function without any user configuration*. If the require configuration, the extensions shouldn't throw any errors or warnings and just let Scaffold continue on as normal. 
+*Extensions should be able to function without any user configuration*. If the require configuration, the extensions shouldn't throw any errors or warnings and just let Scaffold continue on as normal. 
 
 h2. Hooks
 
+Hooks are functions In extensions that are called during a certain point in the processing of the CSS string. There are 2 types of hooks: system hooks and custom hooks. 
+
+The system hooks available allow a certain amount of knowledge about the present state of the CSS string. 
+
+h4. Initialize
+
+This is fired off right at the start, before any processing has occurred. It's used for loading in extra libraries, manipulating settings etc. 
+
+h4. Pre-format
+
+This hook is for formatting the CSS before any processing has occurred. It might include removing of whitespace to improve performance, or un-nesting selectors. 
+
+h4. Pre-process
+
+Used for importing files and generally getting the CSS ready for processing. 
+
+h4. Process
+
+The main work-horse. This is where most of the extensions will take place. It could include replacing selectors, replacing custom properties etc. 
+
+h4. Post-process
+
+Cleaning up anything that wouldn't be considered valid CSS. 
+
+h4. Post-format
+
+Formatting the string before it's returned.
+
+h3. How to use the hooks
+
+Hooks are called by simply having the correctly named method in your class. Every system hook has a single parameter $source which is the CSS object being parsed.  
+
+<pre><code>public function process($source) {} </code></pre>
+
 h3. Custom Hooks
+
+Extensions can create their own hooks as well. For instance, the Constant extension has hooks for before and after the constant replacement. Hooks are created via the $scaffold object:
+
+<pre><code>$this->scaffold->notify('hook name', array(parameters))</code></pre>
+
+Now other extensions can hook into our extension. You can start to see how powerful extensions can become when they can use each other, but in a decoupled way.
 
 h2. Template
 
