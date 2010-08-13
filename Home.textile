@@ -21,6 +21,9 @@ All of this is backed by a strong file cache, so you don't need to worry about t
 
 h2. How does it work?
 
-h2. Techniques
+h2. Next
 
+* [[Basic Setup]]
+* [[Configuration]]
+* [[Creating Extensions]]
 * [[Automatically parsing files with a .htaccess file]]
