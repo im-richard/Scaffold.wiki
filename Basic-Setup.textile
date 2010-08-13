@@ -1,0 +1,9 @@
+Scaffold is relatively easy to setup. The easiest way to set it up is to place the Scaffold directory in the root of your site. If you've downloaded the source directly from github, you'll want to rename the unzipped folder to 'scaffold'. 
+
+To parse CSS files through Scaffold, change the links to CSS files in your HTML to:
+
+     <link rel='stylesheet' href='/scaffold/parse.php?file=/path/to/file.css />
+
+The parse file is where you give Scaffold files, strings or Urls to parse. If you change the file parameter to 'url' you can give it a full url to a remote CSS file. 
+
+The configuration is within the parse.php as well. The reason for this is so that you can move the parse file where ever you want on your server, tell it where the Scaffold directory is, and it will work that way too. This lets you use a single Scaffold install with multiple configurations. 
