@@ -18,3 +18,5 @@ All of this is backed by a strong file cache, so you don't need to worry about t
 * Gzip components
 * Sets a far-future expires header
 * Configures ETags
+
+h2. How does it work?
