@@ -1,5 +1,11 @@
 Scaffold's configuration is stored within parse.php. Without any configuration options, Scaffold will use it's default configuration values (which are used as examples below). This means that you don't actually need to set any configuration options at all. 
 
+h2. System
+
+bc. $system = './';
+
+The path to the Scaffold system folder. You'll only need to change this if you move the parse.php file.
+
 h2. Production (boolean)
 
 bc. $config['production'] = false;
@@ -15,3 +21,29 @@ bc. $config['max_age'] = 3600;
 This sets how long a cached file stays valid for (in seconds). This doesn't affect the headers returned to the browser. After this amount of time, Scaffold will delete the cache file and re-parse it. 
 
 Setting this to false means Scaffold will only recache the file when the original file changes, which is usually what you want. 
+
+h2. Load Paths (array)
+
+bc. $config['load_paths'] = array();
+
+Scaffold can take extra paths for loading files. This will add extra paths to the $scaffold->loader object.
+
+h2. Output Compression
+
+bc. $config['output_compression'] = false;
+
+Compresses the output using gzip encoding. Usually, you'll just use the .htaccess to let the server handle this for you. However, if for some reason you can't do this, Scaffold can handle it for you. You really shouldn't need to enable this in most situations.
+
+It takes a value of 1-9, or false to disable it.
+
+h2. Extensions
+
+bc. $config['extensions'] = array('MyExtension','MyOtherExtension');
+
+This lets you enable extensions. Adding them to this list will automatically load the extension. 
+
+h2. Extension Configuration
+
+bc. $config['MyExtension']['some_option'] = false;
+
+To change options for extensions, just add a key with the extensions name, and then the option name.
