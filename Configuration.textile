@@ -46,4 +46,4 @@ h2. Extension Configuration
 
 bc. $config['MyExtension']['some_option'] = false;
 
-To change options for extensions, just add a key with the extensions name, and then the option name.
+To change options for extensions, just add a key with the extensions name, and then the option name. Refer to the documentation for the individual extension to see what options are available.
