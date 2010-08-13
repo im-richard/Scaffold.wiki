@@ -1,0 +1,11 @@
+h2. Production (boolean)
+
+bc. $config['production'] = false;
+
+Scaffold caches the CSS is parses heavily, and it also sets the browser cache so that the user will only need to download the file once. This make development tricky, as you're constantly changing the CSS and imported files (which might not trigger the cache to be refreshed). By setting it to false, the CSS will always be reparsed. It's not entirely necessary to set this to false while developing, as changes to the requested CSS file will be picked up, and recached and delivered as needed, but there may be some instances where you need the CSS recached every single time.
+
+h2. Cache Lifetime
+
+bc. $config['max_age'] = 3600;
+
+This sets how long a cached file stays valid for. This doesn't affect the headers returned to the browser. After this amount of time, Scaffold will delete the cache file and re-parse it. Setting this to false means Scaffold will only recache the file when the original file changes, which is usually what you want. 
