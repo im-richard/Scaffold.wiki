@@ -2,7 +2,7 @@ Scaffold is relatively easy to setup. The easiest way to set it up is to place t
 
 To parse CSS files through Scaffold, change the links to CSS files in your HTML to:
 
-     <link rel='stylesheet' href='/scaffold/parse.php?file=/path/to/file.css />
+@ <link rel='stylesheet' href='/scaffold/parse.php?file=/path/to/file.css />@
 
 The parse file is where you give Scaffold files, strings or Urls to parse. If you change the file parameter to 'url' you can give it a full url to a remote CSS file. 
 
