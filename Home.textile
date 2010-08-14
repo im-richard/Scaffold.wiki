@@ -23,11 +23,15 @@ h2. How does it work?
 
 h2. Requirements
 
-h2. Example Usage
+* PHP 5.2
 
 h2. Next
 
 * [[Basic Setup]]
 * [[Configuration]]
 * [[Creating Extensions]]
+
+h2. Tips
+
 * [[Automatically parsing files with a .htaccess file]]
+* [[CSS Performance]]
