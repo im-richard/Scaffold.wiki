@@ -1,0 +1,23 @@
+This extension embeds images and fonts within the CSS using Base64 encoding. It adds a new CSS function call @embed()@ which has the same syntax as the @url()@ function.
+
+*Currently it doesn't support Internet Explorer* so you'll need to have a backup rule to account for IE.
+
+```css
+#id
+{
+    background-image:url('path/to/image.png'); /* For IE */
+    background-image:embed('path/to/image.png'); 
+}
+```
+
+h2. Usage
+
+Just use the @embed()@ function where ever you would normally use @url()@ if you want to embed an image or font file.
+
+h2. Settings
+
+This extension has no settings.
+
+h2. Hooks
+
+This extension has no hooks.
