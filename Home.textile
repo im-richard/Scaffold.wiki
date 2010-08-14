@@ -21,6 +21,10 @@ All of this is backed by a strong file cache, so you don't need to worry about t
 
 h2. How does it work?
 
+h2. Requirements
+
+h2. Example Usage
+
 h2. Next
 
 * [[Basic Setup]]
