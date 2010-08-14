@@ -1,1 +1,23 @@
 h2. Absolute URLs
+
+This extension rewrites all relative URLs in url() functions and @import rules so that they are absolute. The reason for this is that if the browser is requesting the file:
+
+```html
+	<link href="/scaffold/parse.php?file=master.css" />
+```
+
+The browser will be looking for files relative to the @/scaffold/@ folder.
+
+h2. Hooks
+
+This extension has no hooks.
+
+h2. Public Methods
+
+h3. find_imports($string)
+
+Finds all @import rules and returns an array of matches.
+
+h3. find_url_functions($url)
+
+Finds all url() functions within a string.
