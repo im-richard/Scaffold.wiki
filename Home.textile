@@ -1,6 +1,8 @@
 h2. What is Scaffold?
 
-Scaffold is a CSS pre-processor built in PHP that allows developers to easily create custom extensions to CSS and reduce the amount of time they spend writing code. Out of the box, you'll get:
+h3. Scaffold is a CSS pre-processor built in PHP that allows developers to easily create custom extensions to CSS and reduce the amount of time they spend writing code. 
+
+Out of the box, you get:
 
 * Nested Selectors
 * Variables
@@ -34,6 +36,20 @@ If the file has changed, Scaffold will recache the file, otherwise it will just 
 h2. Requirements
 
 * PHP 5.2
+
+h2. Setup
+
+[[Download the latest version|http://github.com/anthonyshort/Scaffold/zipball/master]] and place the _scaffold/_ folder somewhere on your webserver.
+
+The @parse.php@ file needs to be accessible to the web, so either put the _scaffold_ folder in your web directory, or move parse.php and change the @$system@ variable inside this file to point to the scaffold directory. @parse.php@ contains the [[configuration options|Configuration]] for Scaffold. 
+
+Now in your HTML reference CSS files by going through the @parse.php@ file:
+
+```html
+  <link href="path/to/parse.php?file=/path/to/stylesheet.css" rel="stylesheet"/>
+```
+
+The file parameter can point to the CSS file using either an *absolute path, a path relative to parse.php or you can add your stylesheet directory* to the @load_paths@ array in @parse.php@.
 
 h2. Next
 
