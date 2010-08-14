@@ -39,7 +39,27 @@ h2. Next
 
 * [[Basic Setup]]
 * [[Configuration]]
+* [[How Extensions Work]]
 * [[Creating Extensions]]
+
+h2. Extensions
+
+* [[AbsoluteUrls]]
+* [[CSSTidy]]
+* [[Embed]]
+* [[Functions]]
+* [[HSL]]
+* [[ImageReplace]]
+* [[Import]]
+* [[Minify]]
+* [[Mixins]]
+* [[NestedSelectors]]
+* [[Properties]]
+* [[Random]]
+* [[Sass]]
+* [[Variables]]
+* [[XMLVariables]]
+* [[YUI]]
 
 h2. Resources
 
