@@ -1,0 +1,69 @@
+This extension allows you to use basic mixins like those used in Sass. Mixins are groups of properties that can take parameters. They're like functions for CSS.
+
+h2. Usage
+
+First, you define a mixin:
+
+```css
+@mixin name
+{
+    color:blue;
+}
+```
+
+Then you call it within the CSS:
+
+```css
+#id
+{
+    @include name;
+}
+```
+
+Which will output:
+
+```css
+#id
+{
+    color:blue;
+}
+```
+
+h3. Adding Parameters
+
+Mixins become even more powerful when you add parameters.
+
+```css
+@mixin box($bg,$border = #eee)
+{
+    display:block;
+    border:1px solid $border;
+    background:$bg;
+    padding:20px;
+}
+
+#error
+{
+    @include box(red,#ff0000);
+}
+```
+
+Which returns:
+
+```css
+#error
+{
+    display:block;
+    border:1px solid #ff0000;
+    background:red;
+    padding:20px;
+}
+```
+
+h2. Settings
+
+This extension has no settings.
+
+h2. Hooks
+
+This extension has no hooks.
