@@ -31,6 +31,6 @@ h2. Settings
 
 This extension has no settings
 
-h3. Hook
+h2. Hooks
 
 This extension has no hooks
