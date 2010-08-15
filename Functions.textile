@@ -2,6 +2,10 @@
 
 This is a special extension that allows other extensions to create custom CSS functions. Extensions with the @register_function@ method can map a function to a CSS function.
 
+h2. Usage
+
+This extension will function automatically when enabled.
+
 h2. Settings 
 
 This extension has no settings.

@@ -8,7 +8,7 @@ The path to the Scaffold system folder. You'll only need to change this if you m
 
 h2. Production (boolean)
 
-bc. $config['production'] = false;
+bc. $config['production'] = true;
 
 Scaffold caches the CSS is parses heavily, and it also sets the browser cache so that the user will only need to download the file once. This make development tricky, as you're constantly changing the CSS and imported files (which might not trigger the cache to be refreshed). By setting it to false, the CSS will always be reparsed. 
 
@@ -16,7 +16,7 @@ It's not entirely necessary to set this to false while developing, as changes to
 
 h2. Cache Lifetime
 
-bc. $config['max_age'] = 3600;
+bc. $config['max_age'] = false;
 
 This sets how long a cached file stays valid for (in seconds). This doesn't affect the headers returned to the browser. After this amount of time, Scaffold will delete the cache file and re-parse it. 
 
@@ -35,6 +35,28 @@ bc. $config['output_compression'] = false;
 Compresses the output using gzip encoding. Usually, you'll just use the .htaccess to let the server handle this for you. However, if for some reason you can't do this, Scaffold can handle it for you. You really shouldn't need to enable this in most situations.
 
 It takes a value of 1-9, or false to disable it.
+
+h2. Configure ETag
+
+bc. $config['set_etag'] = true;
+
+ETags are good for ensuring content is only re-downloaded when it needs to be, but when a file is delivered from many servers, like in a cluster server setup, it can actually cause files to be downloaded more than usual. 
+
+h2. Enable String Source
+
+bc. $config['enable_string'] = false;
+
+Enables the use of strings as a CSS source
+
+bc. http://mysite.com/scaffold/parse.php?string=your_CSS_string_here
+
+h2. Enable URL Source
+
+bc. $config['enable_url'] = false;
+
+Enables the use of URLs as a CSS source
+
+bc. http://mysite.com/scaffold/parse.php?url=http://someothersite.com/stylesheet.css
 
 h2. Extensions
 

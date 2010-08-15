@@ -1,5 +1,9 @@
 This extension uses [[CSSTidy|http://csstidy.sourceforge.net/]] to clean up and reformat the CSS string.
 
+h2. Usage
+
+This extension will function automatically when enabled.
+
 h2. Settings
 
 This extension uses all the options available to CSSTidy. Refer to the [[CSSTidy documentation|http://csstidy.sourceforge.net/usage.php]] for more information.

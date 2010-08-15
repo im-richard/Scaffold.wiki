@@ -51,7 +51,6 @@ The file parameter can point to the CSS file using either an *absolute path, a p
 
 h2. Next
 
-* [[Basic Setup]]
 * [[Configuration]]
 * [[How Extensions Work]]
 * [[Creating Extensions]]
