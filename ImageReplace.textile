@@ -29,8 +29,8 @@ If the image is changed, Scaffold will recalculate the dimensions for you.
 
 h2. Settings
 
-This extension has no settings
+This extension has no settings.
 
 h2. Hooks
 
-This extension has no hooks
+This extension has no hooks.
