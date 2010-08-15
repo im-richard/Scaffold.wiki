@@ -17,7 +17,7 @@ This will find the image and create the properties for you:
 h1
 {
     background:url(path/to/image.png) 0 0 no-repeat;
-    height:0;
+    height:300px;
     width:300px;
     padding-top:300px;
     overflow:hidden;
