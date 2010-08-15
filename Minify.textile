@@ -1,0 +1,13 @@
+This extension uses the [[Minify|http://code.google.com/p/minify/]] library to compress the CSS.
+
+h2. Usage
+
+The CSS will be automatically formatted when this extension is enabled.
+
+h2. Settings
+
+This extension has no settings.
+
+h2. Hooks
+
+This extension has no hooks. 
