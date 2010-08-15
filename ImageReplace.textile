@@ -33,4 +33,4 @@ This extension has no settings.
 
 h2. Hooks
 
-This extension has no hooks.
+This extension has no hooks. 

@@ -56,7 +56,7 @@ bc. $config['enable_url'] = false;
 
 Enables the use of URLs as a CSS source
 
-bc. http://mysite.com/scaffold/parse.php?url=http://someothersite.com/stylesheet.css
+bc. http://mysite.com/scaffold/parse.php?url=http://someothersite.com/stylesheet.css 
 
 h2. Extensions
 

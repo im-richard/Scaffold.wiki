@@ -27,4 +27,4 @@ You might not want every request to CSS files passed to Scaffold, in that case, 
     RewriteCond %{REQUEST_URI} \.css$
     RewriteCond %{QUERY_STRING} parse
     RewriteRule ^(.+)$ /scaffold/parse.php?file=%{REQUEST_URI}&%{QUERY_STRING}
-</IfModule></code></pre>
+</IfModule></code></pre> 
