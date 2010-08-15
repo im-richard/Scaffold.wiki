@@ -1,0 +1,57 @@
+This extension lets you nest selectors within each other.
+
+h2. Usage
+
+```css
+body
+{
+    color:#333;
+
+    p {
+        color:#555;
+    }
+
+    header {
+        padding:20px;
+    }
+}
+```
+
+Will return:
+
+```css
+body { color:#333; }
+body p { color:#555; }
+body header { padding:20px; }
+```
+
+h3. Referencing the parent
+
+There might be times when you need to reference the parent selector to do some more complex nesting:
+
+```css
+body
+{
+   color:#333;
+   & > header { padding:20px; }
+}
+```
+
+Will return
+
+```css
+body {color:#333;}
+body > header { padding:20px; }
+```
+
+The @&@ returns the current parent selector. This means you have access to more complex CSS selectors and you can create a single rule will all it's sub-rules in a single selector.
+
+*Note: This extension will automatically remove all comments.*
+
+h2. Settings
+
+This extension has no settings.
+
+h2. Hooks
+
+This extension has no hooks.
