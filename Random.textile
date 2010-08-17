@@ -1,0 +1,31 @@
+This is a simple extension that demonstrates hows to create your own CSS function. While it might be fun to use a random number in your CSS, I can't think of many uses for it, especially since you'll probably have the CSS cached.
+
+h2. Usage
+
+This is a new CSS function that will create a random number between two other numbers:
+
+```css
+#id
+{
+   height: rand(100,200)px;
+   width:rand(300,350)px;
+}
+```
+
+Output:
+
+```css
+#id
+{
+   height:153px;
+   width:334px;
+}
+```
+
+h2. Settings
+
+This extension has no settings.
+
+h2. Hooks
+
+This extension has no hooks.
