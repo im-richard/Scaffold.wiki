@@ -1,4 +1,4 @@
-This extension allows you to add variables via XML. *It requires the Variables extension.*
+This extension allows you to add variables via XML. *It requires the Variables extension.* 
 
 h2. Usage
 
