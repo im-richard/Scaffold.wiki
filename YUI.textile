@@ -1,0 +1,39 @@
+This extension lets you use the YUI compressor and add the YUI CSS components to your CSS automatically.
+
+h2. Usage
+
+This extension is mostly managed using Scaffold's configuration, it has no CSS interface.
+
+h2. Settings
+
+h3. @$config['YUI']['compress'] = true@
+
+Compresses the CSS using YUI compressor. Requires access to the jar command.
+
+h3. @$config['YUI']['command'] = 'java'@
+
+The java command on the system.
+
+h3. @$config['YUI']['jar']@
+
+The location of the jar file for YUI compressor. By default, it will grab the file from the YUI extension folder.
+
+h3. @$config['YUI']['base']@
+
+Include the YUI base CSS file.
+
+h3. @$config['YUI']['fonts']@
+
+Include the YUI fonts CSS file.
+
+h3. @$config['YUI']['grids']@
+
+Include the YUI grids CSS file.
+
+h3. @$config['YUI']['reset']@
+
+Include the YUI reset CSS file.
+
+h2. Hooks
+
+This extension has no hooks
