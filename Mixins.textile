@@ -30,7 +30,7 @@ Which will output:
 ```
 
 h3. Adding Parameters
-
+ 
 Mixins become even more powerful when you add parameters.
 
 ```css

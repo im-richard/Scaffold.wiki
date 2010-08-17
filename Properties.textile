@@ -30,4 +30,4 @@ public function register_property($properties)
 }
 ```
 
-When the @image-replace@ property is encountered in the CSS, it will call the @image_replace@ function in the object in @$this@.
+When the @image-replace@ property is encountered in the CSS, it will call the @image_replace@ function in the object in @$this@. 
