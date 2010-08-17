@@ -12,14 +12,14 @@ Here's an example:
    background: hsla(100,100,100,0.5);
    color:hsl(100,56,46);
 }
-```  
+```
 ```css
 #id
 {
    background: rgba(255,255,255,0.5);
    color:rgb(95,183,52);
 }
-```  
+```
 
 h2. Settings
 
