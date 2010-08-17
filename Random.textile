@@ -7,7 +7,7 @@ This is a new CSS function that will create a random number between two other nu
 ```css
 #id
 {
-   height: rand(100,200)px;
+   height:rand(100,200)px;
    width:rand(300,350)px;
 }
 ```
