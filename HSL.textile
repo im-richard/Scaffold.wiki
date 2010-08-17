@@ -1,0 +1,23 @@
+The HSL extension allows you to use the @hsl()@ CSS3 color function with any browser by converting them to rgb values.
+
+h2. Usage
+
+Anytime you use the @hsl@ or @hsla@ color function in your CSS, Scaffold will automatically convert it to an @rgb@ or @rgba@ equivalent.
+
+Here's an example:
+
+```css
+#id
+{
+   background: hsla(200,100,100,0.5);
+   color:hsl(100,100,100);
+}
+ ```  
+
+h2. Settings
+
+This extension has no settings. 
+
+h2. Hooks
+
+This extension has no hooks.
