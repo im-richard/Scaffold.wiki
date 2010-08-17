@@ -2,7 +2,7 @@ This extension allows you to parse your CSS through [[Sass|http://sass-lang.com/
 
 This allows you to bypass the need to touch the command line to use Sass, which is something a lot of designers might avoid. Rather than using a program to check if a file has changed and recompile the Sass file or recompiling it manually in the command line, Scaffold allows you to test it in the browser as you normally would. Just refresh the page. 
 
-See the [[Sass documentation|http://sass-lang.com/docs.html]] to learn about all of it's super awesome features. 
+See the [[Sass documentation|http://sass-lang.com/docs.html]] to learn about all of it's super awesome features.
 
 *To use this extension, you should make sure you don't have the Mixins or Nested Selectors extensions enabled.*
 
@@ -61,4 +61,4 @@ The system command to use Sass.
 
 h2. Hooks
 
-This extension has no hooks.
+This extension has no hooks :(
