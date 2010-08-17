@@ -54,6 +54,8 @@ h2. Next
 * [[Configuration]]
 * [[How Extensions Work]]
 * [[Creating Extensions]]
+* [[Creating your own CSS properties]]
+* [[Creating your own CSS functions]]
 
 h2. Extensions
 
